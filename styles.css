@@ -419,9 +419,9 @@ body {
 
 .tech-stack {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 1rem;
-    max-width: 500px;
+    max-width: 600px;
 }
 
 .tech-item {
@@ -777,7 +777,7 @@ body {
     }
 
     .tech-stack {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 
@@ -801,6 +801,6 @@ body {
     }
 
     .tech-stack {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 }
