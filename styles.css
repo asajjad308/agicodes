@@ -421,7 +421,7 @@ body {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 1rem;
-    max-width: 400px;
+    max-width: 500px;
 }
 
 .tech-item {
@@ -777,7 +777,7 @@ body {
     }
 
     .tech-stack {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
@@ -798,5 +798,9 @@ body {
     .service-card,
     .contact-form {
         padding: 1.5rem;
+    }
+
+    .tech-stack {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
